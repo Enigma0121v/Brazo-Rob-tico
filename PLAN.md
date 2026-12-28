@@ -2,7 +2,7 @@
 
 **Objetivo de esta fase:** armar un lector de ondas cerebrales de un canal con Arduino y AD8232, y un programa que lo lea, lo muestre, lo grabe y reconozca al menos una señal voluntaria.
 
-**Estado:** propuesta, 2026-12-28. Falta que Luis la revise. No se construyó ni se midió nada todavía.
+**Estado:** aprobado por Luis el 2026-12-28. En curso la etapa 0: el [programa](programa/) está escrito y probado solo con señales simuladas.
 
 ## Qué se puede esperar del AD8232
 
@@ -47,7 +47,7 @@ Cada etapa termina cuando cumple su criterio. Los criterios numéricos son metas
 
 ### Etapa 1. Comprobar el AD8232 con el corazón
 
-Conexión para una placa tipo Arduino Uno, sujeta a confirmar el modelo [4]:
+Conexión para el Arduino Uno Mini [4]:
 
 | AD8232 | Arduino |
 | --- | --- |
@@ -119,7 +119,6 @@ Conviene comprar lo de la etapa 3 recién cuando la etapa 1 funcione. Los motore
 
 ## Datos que faltan
 
-- Modelo exacto del Arduino: define voltajes, precisión y memoria.
 - Lista de los sensores que hay: uno sirve para la etapa 0.
 - Si la computadora es portátil: hace falta una con batería para la regla 1.
 
