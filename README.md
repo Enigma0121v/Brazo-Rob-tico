@@ -4,7 +4,7 @@ Prótesis electromecánica de brazo controlada por un programa que lee las ondas
 
 ## Estado
 
-Etapa inicial. Todavía no hay hardware elegido, ni programa, ni pruebas hechas.
+Etapa inicial. Hay un [plan de trabajo](PLAN.md) aprobado para el lector de ondas cerebrales, que empieza con un Arduino Uno Mini y un AD8232 todavía sin comprar. El [programa lector](programa/) ya funciona con señales simuladas. Falta probarlo con el Arduino real.
 
 ## Dónde está cada cosa
 
