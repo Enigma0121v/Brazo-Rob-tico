@@ -1,0 +1,3 @@
+# Las grabaciones de ondas cerebrales son datos personales: no se suben.
+/datos/*
+!/datos/README.md
